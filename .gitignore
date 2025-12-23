@@ -1,0 +1,4 @@
+# Node and Python artifacts (not needed)
+node_modules/
+__pycache__/
+.DS_Store

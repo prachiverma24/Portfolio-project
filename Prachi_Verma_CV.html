@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prachi Verma - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #0ef;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            color: #1f242d;
+            margin-bottom: 10px;
+        }
+        
+        .header h2 {
+            font-size: 1.3em;
+            color: #0ef;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.9em;
+            color: #666;
+        }
+        
+        .contact-info a {
+            color: #0ef;
+            text-decoration: none;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 1.5em;
+            color: #1f242d;
+            border-bottom: 2px solid #0ef;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        
+        .experience-item, .education-item, .project-item {
+            margin-bottom: 20px;
+        }
+        
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .item-title {
+            font-weight: bold;
+            color: #1f242d;
+            font-size: 1.1em;
+        }
+        
+        .item-date {
+            color: #0ef;
+            font-style: italic;
+        }
+        
+        .item-subtitle {
+            color: #666;
+            margin-bottom: 8px;
+        }
+        
+        .item-description {
+            margin-left: 15px;
+            color: #555;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+        
+        .skill-item {
+            background: #f8f8f8;
+            padding: 10px 15px;
+            border-left: 3px solid #0ef;
+        }
+        
+        ul {
+            margin-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 5px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .cv-container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="header">
+            <h1>PRACHI VERMA</h1>
+            <h2>Web Developer</h2>
+            <div class="contact-info">
+                <span>📧 prachiverma196@gmail.com</span>
+                <span>📱 +91 9317107586</span>
+                <span>📍 Shimla, India</span>
+            </div>
+            <div class="contact-info" style="margin-top: 10px;">
+                <a href="https://linkedin.com/in/prachi-verma-735b69323" target="_blank">LinkedIn</a>
+                <a href="https://github.com/prachiverma24" target="_blank">GitHub</a>
+                <a href="https://www.codechef.com/users/prachiverma15" target="_blank">CodeChef</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Professional Summary</h3>
+            <p>Passionate and creative web developer with a strong foundation in modern web technologies. Specializing in building responsive, user-friendly websites with clean code and best practices. Currently seeking internship opportunities to apply my skills, learn from experienced professionals, and contribute to innovative projects.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Education</h3>
+            <div class="education-item">
+                <div class="item-header">
+                    <span class="item-title">Bachelor of Computer Applications (BCA)</span>
+                    <span class="item-date">2024 - Present</span>
+                </div>
+                <div class="item-subtitle">Eternal University, Himachal Pradesh</div>
+                <div class="item-description">
+                    <p>Currently in Second Year | Relevant coursework: Data Structures, Algorithms, Web Development, Database Management</p>
+                </div>
+            </div>
+            
+            <div class="education-item">
+                <div class="item-header">
+                    <span class="item-title">Higher Secondary Education (PCB)</span>
+                    <span class="item-date">2022 - 2024</span>
+                </div>
+                <div class="item-subtitle">Govt. Sen. Sec. School Oachghat, Solan</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Technical Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <strong>Frontend:</strong> HTML5, CSS3, JavaScript, React
+                </div>
+                <div class="skill-item">
+                    <strong>Backend:</strong> Node.js, Express.js
+                </div>
+                <div class="skill-item">
+                    <strong>Database:</strong> MongoDB, MySQL (Familiar)
+                </div>
+                <div class="skill-item">
+                    <strong>Tools:</strong> Git, GitHub, VS Code
+                </div>
+                <div class="skill-item">
+                    <strong>Design:</strong> Responsive Design, UI/UX
+                </div>
+                <div class="skill-item">
+                    <strong>Other:</strong> Problem Solving, Algorithms
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Projects</h3>
+            
+            <div class="project-item">
+                <div class="item-header">
+                    <span class="item-title">Portfolio Website</span>
+                    <span class="item-date">2025</span>
+                </div>
+                <div class="item-description">
+                    <ul>
+                        <li>Developed a responsive personal portfolio website using HTML, CSS, and JavaScript</li>
+                        <li>Implemented smooth animations and modern UI/UX design principles</li>
+                        <li>Optimized for performance and accessibility across all devices</li>
+                        <li><strong>Technologies:</strong> HTML5, CSS3, JavaScript, Responsive Design</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <span class="item-title">E-Commerce Website</span>
+                    <span class="item-date">2024</span>
+                </div>
+                <div class="item-description">
+                    <ul>
+                        <li>Built a full-featured e-commerce platform with shopping cart functionality</li>
+                        <li>Implemented product filters and search capabilities</li>
+                        <li>Integrated secure checkout process and payment gateway</li>
+                        <li><strong>Technologies:</strong> HTML, CSS, JavaScript, Node.js</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <span class="item-title">Donation Website</span>
+                    <span class="item-date">2025</span>
+                </div>
+                <div class="item-description">
+                    <ul>
+                        <li>Created a donation platform to facilitate charitable contributions</li>
+                        <li>Implemented user-friendly interface for donors and recipients</li>
+                        <li>Developed secure payment processing system</li>
+                        <li><strong>Technologies:</strong> HTML, CSS, JavaScript, Database Integration</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="item-header">
+                    <span class="item-title">Emergency Alert Website</span>
+                    <span class="item-date">2025</span>
+                </div>
+                <div class="item-description">
+                    <ul>
+                        <li>Developed an emergency alert system for quick response situations</li>
+                        <li>Implemented real-time notification system</li>
+                        <li>Designed responsive interface for multiple device access</li>
+                        <li><strong>Technologies:</strong> HTML, CSS, JavaScript, Node.js</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Competitive Programming</h3>
+            <div class="project-item">
+                <div class="item-description">
+                    <ul>
+                        <li><strong>CodeChef:</strong> Active participant in coding challenges</li>
+                        <li>Strong problem-solving skills with focus on algorithms and data structures</li>
+                        <li>Regular practice on platforms like CodeChef, LeetCode, and HackerRank</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Achievements & Certifications</h3>
+            <div class="item-description">
+                <ul>
+                    <li>Completed React Bootcamp (3 Months)</li>
+                    <li>AI Certification</li>
+                    <li>Training and Placement (TnP) Certificate</li>
+                    <li>Participated in various hackathons</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Soft Skills</h3>
+            <div class="item-description">
+                <ul>
+                    <li>Strong communication and teamwork abilities</li>
+                    <li>Quick learner with passion for new technologies</li>
+                    <li>Problem-solving mindset and attention to detail</li>
+                    <li>Time management and ability to work under deadlines</li>
+                    <li>Eager to learn and grow in a professional environment</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">Languages</h3>
+            <div class="item-description">
+                <ul>
+                    <li><strong>English:</strong> Fluent (Written and Spoken)</li>
+                    <li><strong>Hindi:</strong> Native</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section" style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd;">
+            <p style="color: #666; font-style: italic;">Available for internship opportunities | Open to relocation</p>
+        </div>
+    </div>
+</body>
+</html>
