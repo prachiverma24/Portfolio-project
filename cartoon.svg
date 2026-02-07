@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Redesigned SVG: transparent background, character scaled to fill the circular frame more effectively -->
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- transparent background so site circle shows through -->
+
+  <!-- subtle shadow behind the whole avatar to give depth -->
+  <ellipse cx="400" cy="560" rx="170" ry="20" fill="url(#shadow)" />
+
+  <!-- dark halo circle behind head (smaller) -->
+  <circle cx="400" cy="300" r="160" fill="#2f343a" />
+
+  <!-- torso / hoodie (larger, fills space) -->
+  <path d="M250 420 C300 310, 500 310, 550 420 L530 520 L270 520 Z" fill="#ff89a6" stroke="#d85f86" stroke-width="3"/>
+
+  <!-- laptop front (in front of torso) -->
+  <rect x="290" y="470" width="220" height="90" rx="10" fill="#cfcfcf" stroke="#bdbdbd" stroke-width="2"/>
+  <rect x="330" y="410" width="140" height="90" rx="8" fill="#8f9aa0" stroke="#6e7880" stroke-width="3"/>
+  <g transform="translate(360,452)">
+    <circle cx="40" cy="20" r="18" fill="#e86b6b"/>
+    <text x="40" y="26" font-size="16" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="700">&lt;/&gt;</text>
+  </g>
+
+  <!-- head (bigger) -->
+  <circle cx="400" cy="230" r="90" fill="#ffd6c6" stroke="#caa291" stroke-width="2" />
+
+  <!-- hair covering more of the head to match attached style -->
+  <path d="M320 220 C320 160, 360 130, 400 130 C440 130, 480 160, 480 220 C520 240, 500 320, 400 320 C300 320, 280 240, 320 220 Z" fill="#7a3f2f" stroke="#5a2e22" stroke-width="2"/>
+
+  <!-- glasses (centered) -->
+  <rect x="350" y="215" width="40" height="28" rx="6" fill="none" stroke="#162933" stroke-width="5"/>
+  <rect x="410" y="215" width="40" height="28" rx="6" fill="none" stroke="#162933" stroke-width="5"/>
+  <line x1="390" y1="229" x2="410" y2="229" stroke="#162933" stroke-width="4"/>
+
+  <!-- eyes and smile -->
+  <circle cx="372" cy="229" r="4" fill="#08121a" />
+  <circle cx="428" cy="229" r="4" fill="#08121a" />
+  <path d="M375 255 Q400 275 425 255" stroke="#a0574a" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- subtle ear hints -->
+  <circle cx="320" cy="240" r="6" fill="#ffd6c6" />
+  <circle cx="480" cy="240" r="6" fill="#ffd6c6" />
+
+  <!-- small decorative lines to match style -->
+  <g opacity="0.9" fill="#e6eef0">
+    <rect x="260" y="150" width="8" height="4" rx="2" />
+    <rect x="280" y="150" width="40" height="4" rx="2" />
+    <rect x="340" y="150" width="28" height="4" rx="2" />
+    <rect x="420" y="150" width="38" height="4" rx="2" />
+  </g>
+
+</svg>
