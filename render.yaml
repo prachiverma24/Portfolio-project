@@ -1,0 +1,9 @@
+services:
+  - type: static
+    name: prachi-portfolio
+    env: static
+    repo: https://github.com/prachiverma24/Portfolio-project
+    branch: main
+    buildCommand: ""       # no build step for plain HTML/CSS/JS
+    staticPublishPath: "." # publish from repo root
+    plan: free
